@@ -112,6 +112,19 @@
             <span>Quality service guaranteed</span>
         </div>
     </footer>
-    <script>document.getElementById('yr').textContent= new Date().getFullYear();</script>
+    <script>
+         document.getElementById('yr').textContent = new Date().getFullYear();
+         var video = document.getElementById('heroVideo');
+         var soundBtn = document.getElementById('soundBtn');
+         soundBtn.onclick = function() {
+             if (video.muted) {
+                 video.muted = false;
+                 soundBtn.innerHTML = '&#128266;'; // Sound on icon
+             } else {
+                 video.muted = true;
+                 soundBtn.innerHTML = '&#128263;'; // Sound off icon
+             }
+         };
+    </script>
     </body>
 </html>
